@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-labelledby="title desc">
+  <title>第六步的钉子、两个人和长度 23.5557 的绳子</title>
+  <desc>钉子与左边的人固定在 0、0；右边的人在第六步位于 22.2824、7.6397；出发位置 70、24 用细线圆表示。</desc>
+  <rect width="940" height="470" fill="#ffffff"/>
+  <line x1="112.00" y1="365.00" x2="357.11" y2="280.96" stroke="#5b4636" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="882.00" cy="101.00" r="19" fill="none" stroke="#6b7280" stroke-width="1.8"/>
+  <g aria-label="钉子十字">
+    <line x1="87.00" y1="365.00" x2="137.00" y2="365.00" stroke="#171717" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="112.00" y1="340.00" x2="112.00" y2="390.00" stroke="#171717" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <circle cx="112.00" cy="365.00" r="19" fill="none" stroke="#6b7280" stroke-width="1.8"/>
+  <circle cx="112.00" cy="365.00" r="16" fill="#171717"/>
+  <circle cx="357.11" cy="280.96" r="16" fill="#171717"/>
+  <text x="248.50" y="363.66" text-anchor="middle" dominant-baseline="middle" font-family="&quot;Noto Sans CJK SC&quot;, &quot;Noto Sans SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;DejaVu Sans&quot;, sans-serif" font-size="24" font-weight="700" fill="#171717" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">23.5557</text>
+  <text x="112.00" y="423.00" text-anchor="middle" font-family="&quot;Noto Sans CJK SC&quot;, &quot;Noto Sans SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;DejaVu Sans&quot;, sans-serif" font-size="23" font-weight="600" fill="#171717" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">0、0</text>
+  <text x="384.11" y="315.96" text-anchor="start" font-family="&quot;Noto Sans CJK SC&quot;, &quot;Noto Sans SC&quot;, &quot;WenQuanYi Micro Hei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;DejaVu Sans&quot;, sans-serif" font-size="22" font-weight="600" fill="#171717" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">22.2824、7.6397</text>
+</svg>
